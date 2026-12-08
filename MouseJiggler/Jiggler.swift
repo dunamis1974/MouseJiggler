@@ -88,14 +88,11 @@ final class Jiggler: ObservableObject {
 
     private func jiggle() {
         guard let origin = CGEvent(source: nil)?.location else { return }
-        let bounds = CGDisplayBounds(CGMainDisplayID())
-        var dx = distance
-        if origin.x + dx >= bounds.maxX { dx = -dx }
-        let target = CGPoint(
-            x: min(max(origin.x + dx, bounds.minX), bounds.maxX - 1),
-            y: origin.y
-        )
-        postMove(to: target)
+        var display: CGDirectDisplayID = 0
+        var count: UInt32 = 0
+        CGGetDisplaysWithPoint(origin, 1, &display, &count)
+        let bounds = CGDisplayBounds(count > 0 ? display : CGMainDisplayID())
+        postMove(to: JiggleMath.target(origin: origin, distance: distance, bounds: bounds))
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) { [weak self] in
             MainActor.assumeIsolated {
                 self?.postMove(to: origin)

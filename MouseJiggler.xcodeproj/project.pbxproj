@@ -6,16 +6,30 @@
 	};
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA0000000000000000000013 /* JiggleMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000012 /* JiggleMath.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		AA0000000000000000000001 /* MouseJiggler.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MouseJiggler.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000010 /* MouseJigglerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MouseJigglerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000012 /* JiggleMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseJiggler/JiggleMath.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AA0000000000000000000002 /* MouseJiggler */ = {isa = PBXFileSystemSynchronizedRootGroup; path = MouseJiggler; sourceTree = "<group>"; };
+		AA0000000000000000000011 /* MouseJigglerTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = MouseJigglerTests; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		AA0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000015 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,6 +43,8 @@
 			isa = PBXGroup;
 			children = (
 				AA0000000000000000000002 /* MouseJiggler */,
+				AA0000000000000000000011 /* MouseJigglerTests */,
+				AA0000000000000000000012 /* JiggleMath.swift */,
 				AA0000000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -37,6 +53,7 @@
 			isa = PBXGroup;
 			children = (
 				AA0000000000000000000001 /* MouseJiggler.app */,
+				AA0000000000000000000010 /* MouseJigglerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -66,6 +83,28 @@
 			productReference = AA0000000000000000000001 /* MouseJiggler.app */;
 			productType = "com.apple.product-type.application";
 		};
+		AA0000000000000000000017 /* MouseJigglerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000001A /* Build configuration list for PBXNativeTarget "MouseJigglerTests" */;
+			buildPhases = (
+				AA0000000000000000000014 /* Sources */,
+				AA0000000000000000000015 /* Frameworks */,
+				AA0000000000000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000011 /* MouseJigglerTests */,
+			);
+			name = MouseJigglerTests;
+			packageProductDependencies = (
+			);
+			productName = MouseJigglerTests;
+			productReference = AA0000000000000000000010 /* MouseJigglerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -77,6 +116,9 @@
 				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					AA0000000000000000000006 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					AA0000000000000000000017 = {
 						CreatedOnToolsVersion = 27.2;
 					};
 				};
@@ -96,12 +138,20 @@
 			projectRoot = "";
 			targets = (
 				AA0000000000000000000006 /* MouseJiggler */,
+				AA0000000000000000000017 /* MouseJigglerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		AA0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000016 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,6 +165,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000013 /* JiggleMath.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -212,6 +270,30 @@
 			};
 			name = Release;
 		};
+		AA0000000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.injectops.MouseJigglerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.injectops.MouseJigglerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -220,6 +302,15 @@
 			buildConfigurations = (
 				AA000000000000000000000E /* Debug */,
 				AA000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000001A /* Build configuration list for PBXNativeTarget "MouseJigglerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000018 /* Debug */,
+				AA0000000000000000000019 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
